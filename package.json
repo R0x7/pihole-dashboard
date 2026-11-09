@@ -27,5 +27,8 @@
     "vite": "^8.3.6",
     "vitest": "^5.1.0"
   },
-  "author": "R0x7"
+  "author": "R0x7",
+  "dependencies": {
+    "koffi": "^3.3.7"
+  }
 }
